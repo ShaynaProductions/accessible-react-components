@@ -18,9 +18,14 @@ components. The Docusaurus site is in `docs/` and imports the separate
 is where examples can add styling and behavior to library components.
 
 Run the documentation site with `yarn docs:dev` and build it with
-`yarn docs:build`.
-Before deploying the site, replace the example `url` in
-`docs/docusaurus.config.ts` with the documentation site's public URL.
+`yarn docs:build`. The build output is written to `docs/build`.
+
+The `Deploy documentation` GitHub Actions workflow publishes the site to
+GitHub Pages whenever changes are pushed to `main`. To activate it, open the
+repository's **Settings → Pages**, set the build and deployment source to
+**GitHub Actions**, and push to `main` (or run the workflow manually from the
+**Actions** tab). The site will be available at
+`https://shaynaproductions.github.io/accessible-react-components/`.
 
 ## Testing
 

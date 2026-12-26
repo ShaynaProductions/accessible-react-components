@@ -3,8 +3,8 @@ import type { Config } from "@docusaurus/types";
 const config: Config = {
   title: "Accessible React Components",
   tagline: "Accessible components, documented and ready to use.",
-  url: "https://your-site.example.com",
-  baseUrl: "/",
+  url: "https://shaynaproductions.github.io",
+  baseUrl: "/accessible-react-components/",
   onBrokenLinks: "throw",
   markdown: {
     hooks: {
