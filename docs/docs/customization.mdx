@@ -1,0 +1,18 @@
+---
+title: Extending components
+---
+
+import { ExtendedButton } from "@accessible-react-components/showcase";
+
+# Extending components
+
+The documentation site uses the `@accessible-react-components/showcase`
+workspace instead of importing core components directly. That layer composes
+the library's `Button`, adds its own styles, and tracks activations with a
+polite live announcement.
+
+<ExtendedButton />
+
+The example preserves the core button's native attributes and callback while
+adding presentation and behavior. Use the same pattern to keep library
+primitives reusable and put product-specific extensions in a separate layer.

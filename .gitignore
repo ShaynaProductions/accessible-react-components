@@ -1,0 +1,10 @@
+node_modules/
+.yarn/
+.pnp.*
+dist/
+coverage/
+storybook-static/
+docs/.docusaurus/
+docs/build/
+*.tsbuildinfo
+.idea/

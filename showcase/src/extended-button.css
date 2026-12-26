@@ -1,0 +1,44 @@
+.extended-button {
+  display: inline-grid;
+  justify-items: center;
+  gap: 0.75rem;
+}
+
+.extended-button__control {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.75rem 1.25rem;
+  color: #fff;
+  background: #216e73;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.extended-button__control:hover:not(:disabled) {
+  background: #174c50;
+  transform: translateY(-1px);
+}
+
+.extended-button__control:focus-visible {
+  outline: 3px solid #f0a202;
+  outline-offset: 3px;
+}
+
+.extended-button__control:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.extended-button__count {
+  min-height: 1.5em;
+  color: #424b4b;
+  font-size: 0.9rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .extended-button__control {
+    transition: none;
+  }
+}
