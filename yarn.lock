@@ -5422,6 +5422,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@types/prop-types@npm:*":
+  version: 15.7.15
+  resolution: "@types/prop-types@npm:15.7.15"
+  checksum: 31aa2f59b28f24da6fb4f1d70807dae2aedfce090ec63eaf9ea01727a9533ef6eaf017de5bff99fbccad7d1c9e644f52c6c2ba30869465dd22b1a7221c29f356
+  languageName: node
+  linkType: hard
+
 "@types/qs@npm:*":
   version: 6.15.1
   resolution: "@types/qs@npm:6.15.1"
@@ -5433,6 +5440,15 @@ __metadata:
   version: 1.2.7
   resolution: "@types/range-parser@npm:1.2.7"
   checksum: 95640233b689dfbd85b8c6ee268812a732cf36d5affead89e806fe30da9a430767af8ef2cd661024fd97e19d61f3dec75af2df5e80ec3bea000019ab7028629a
+  languageName: node
+  linkType: hard
+
+"@types/react-dom@npm:^18":
+  version: 18.3.7
+  resolution: "@types/react-dom@npm:18.3.7"
+  peerDependencies:
+    "@types/react": ^18.0.0
+  checksum: c8b63ec944d2a68992b4dba474003fe55ee1d949c4b9c8fe97eecb2290de23f76acfb670b2f7ceb46a5fc8e46808d1745369b03edda48a7a0cf730eff4c5d315
   languageName: node
   linkType: hard
 
@@ -5492,6 +5508,16 @@ __metadata:
   dependencies:
     csstype: ^3.2.2
   checksum: 9be36f93a7334a6a3e0efec5aa600ea3ef85a553687eae7b7f644f80dc90ff376c5483ea1d4474bfce55873ceb07171348bce52178c6c7a7cea70d9549ec93c7
+  languageName: node
+  linkType: hard
+
+"@types/react@npm:^18":
+  version: 18.3.33
+  resolution: "@types/react@npm:18.3.33"
+  dependencies:
+    "@types/prop-types": "*"
+    csstype: ^3.2.2
+  checksum: 37ab1b9e60d6a1bb9099f81b7c9042ff38e8263a20eb8e4006cdb76cb69d626408493f1dd6e26ba7c957931563916dc967d3fa60a3e1b75bf1614d10d5902fce
   languageName: node
   linkType: hard
 
@@ -6076,6 +6102,8 @@ __metadata:
     "@docusaurus/core": 3.10.2
     "@docusaurus/preset-classic": 3.10.2
     "@mdx-js/react": ^3.0.0
+    "@types/react": ^18
+    "@types/react-dom": ^18
     clsx: ^2.1.1
     prism-react-renderer: ^2.4.1
     react: ^18.3.1
