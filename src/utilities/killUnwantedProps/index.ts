@@ -1,0 +1,1 @@
+export { killUnwantedProps } from "./killUnwantedProps";
