@@ -1,4 +1,3 @@
-
 import {type JSX} from "react";
 import Button from "../Button";
 import {ButtonProps} from "../ButtonTypes";
