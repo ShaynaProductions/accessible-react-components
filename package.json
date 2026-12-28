@@ -11,10 +11,12 @@
   "files": [
     "dist"
   ],
+  "types": "./dist/index.d.ts",
   "main": "./dist/accessible-react-components.cjs",
   "module": "./dist/accessible-react-components.js",
   "exports": {
     ".": {
+      "types": "./dist/index.d.ts",
       "import": "./dist/accessible-react-components.js",
       "require": "./dist/accessible-react-components.cjs"
     }
@@ -27,10 +29,10 @@
     "test:watch": "jest --watch",
     "test:coverage": "yarn test --coverage",
     "lint": "eslint .",
-    "build": "vite build && tsc --noEmit",
+    "build": "vite build && tsc --noEmit && tsc -p tsconfig.types.json",
     "storybook": "storybook dev -p 6007",
     "build-storybook": "storybook build",
-    "storybook:showcase": "storybook dev --config-dir showcase/.storybook -p 6008",
+    "storybook:showcase": "storybook dev --config-dir showcase/.storybook -p 6006",
     "build-storybook:showcase": "storybook build --config-dir showcase/.storybook --output-dir showcase/storybook-static",
     "docs:dev": "yarn build && yarn workspace @accessible-react-components/showcase typecheck && yarn workspace accessible-react-components-docs start",
     "docs:build": "yarn build && yarn workspace @accessible-react-components/showcase typecheck && yarn workspace accessible-react-components-docs build"

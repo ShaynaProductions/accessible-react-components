@@ -10,6 +10,9 @@
       "import": "./src/index.tsx"
     }
   },
+  "dependencies": {
+    "accessible-react-components": "workspace:*"
+  },
   "scripts": {
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
