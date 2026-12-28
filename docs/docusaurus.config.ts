@@ -1,3 +1,4 @@
+import { resolve } from "node:path";
 import type { Config } from "@docusaurus/types";
 
 const config: Config = {
@@ -25,6 +26,20 @@ const config: Config = {
         },
       },
     ],
+  ],
+  plugins: [
+    function libraryWebpackAlias({ siteDir }) {
+      return {
+        name: "library-webpack-alias",
+        configureWebpack: () => ({
+          resolve: {
+            alias: {
+              "@": resolve(siteDir, "../src"),
+            },
+          },
+        }),
+      };
+    },
   ],
   themeConfig: {
     navbar: {

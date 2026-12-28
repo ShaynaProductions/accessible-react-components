@@ -1,0 +1,1 @@
+export type {AriaAttributeName, DocumentedAriaAttribute, ElementAriaArgTypes, RegisteredAriaRole} from "./ariaTypes"
