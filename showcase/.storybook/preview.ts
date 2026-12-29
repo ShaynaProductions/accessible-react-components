@@ -1,5 +1,6 @@
-import "../../storybook/storybookDisclosure.css";
+import "../theme-system/index.css";
 import "../src/styles.css";
+import "../../storybook/storybookDisclosure.css";
 import type {Preview} from "@storybook/react";
 
 const preview: Preview = {

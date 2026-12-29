@@ -1,0 +1,64 @@
+@layer default-theme {
+    :root {
+        /* Button  */
+        --button-padding: calc(var(--rpx) * 4) calc(var(--rpx) * 12);
+
+        --button-border-radius: calc(var(--rpx) * 8);
+        --button-border-width: var(--theme-border-width);
+        --button-font-size: inherit;
+        --button-font-weight: 500;
+        --button-line-height: 1.4;
+        --button-letter-spacing: normal;
+
+        /* Default - Solid */
+        --button-background: var(--component-background);
+        --button-background-disabled: var(--component-background-disabled);
+        --button-background-focused: var(--component-background-focused);
+        --button-background-hovered: var(--component-background-hovered);
+        --button-background-pressed: var(--component-background-pressed);
+
+        --button-border-color: var(--component-border-color);
+        --button-border-color-disabled: var(--component-border-color-disabled);
+        --button-border-color-focused: var(--component-border-color-focused);
+        --button-border-color-hovered: var(--component-border-color-hovered);
+        --button-border-color-pressed: var(--component-border-color-pressed);
+
+        --button-color: var(--component-color);
+        --button-color-disabled: var(--component-color-disabled);
+        --button-color-focused: var(--component-color-focused);
+        --button-color-hovered: var(--component-color-hovered);
+        --button-color-pressed: var(--component-color-pressed);
+
+        --button-fill: var(--button-color);
+        --button-fill-disabled: var(--button-color-disabled);
+        --button-fill-focused: var( --button-color-focused);
+        --button-fill-hovered: var(--button-color-hovered);
+        --button-fill-pressed: var(--button-color-pressed);
+
+        /* Links */
+        --component-link-border-radius: calc(var(--rpx) * 4);
+        --component-link-focus-outline: calc(var(--rpx) * 0);
+        --component-link-outline-offset:  calc(var(--rpx) * 4);
+        --component-link-background: transparent;
+
+
+        --component-link-background-focused: var(--component-background-focused);
+        --component-link-background-hovered: var(--component-background-pressed);
+        --component-link-background-pressed: var(--component-background-pressed);
+        --component-link-color: var(--component-text-color);
+        --component-link-color-disabled: var(--component-text-color-disabled);
+        --component-link-color-focused: var(--component-text-color-focused);
+        --component-link-color-hovered: var(--component-text-color-hovered);
+        --component-link-color-pressed: var(--component-text-color-pressed);
+        --component-link-fill: var(--component-link-color);
+
+
+        --svg-button-min-width: calc(var(--rpx) * 24);
+        --svg-color: var(--component-color);
+        --svg-fill: var(--component-color);
+        --svg-stroke: var(--component-color);
+
+
+    }
+
+}

@@ -1,0 +1,37 @@
+@layer system {
+    /*Based off Hue 160 - Vibrant */
+
+    :root {
+
+        --raw-teal-1: 160 95% 95%;
+        --raw-teal-2: 160 95% 90%;
+        --raw-teal-3: 160 95% 80%;
+        --raw-teal-4: 160 95% 70%;
+        --raw-teal-5: 160 95% 55%;
+        --raw-teal-6: 160 89% 45%;
+        --raw-teal-7: 160 95% 35%;
+
+        --teal-1: hsl(var(--raw-teal-1));
+        --teal-2: hsl(var(--raw-teal-2));
+        --teal-3: hsl(var(--raw-teal-3));
+        --teal-4: hsl(var(--raw-teal-4));
+        --teal-5: hsl(var(--raw-teal-5));
+        --teal-6: hsl(var(--raw-teal-6));
+        --teal-7: hsl(var(--raw-teal-7));
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root {
+            /*Light Desaturated - Background */
+            --raw-teal-7: 160 95% 95%;
+            --raw-teal-6: 160 95% 90%;
+            --raw-teal-5: 160 95% 80%;
+            --raw-teal-4: 160 95% 70%;
+            --raw-teal-3: 160 95% 55%;
+            --raw-teal-2: 160 95% 45%;
+            --raw-teal-1: 160 95% 35%;
+        }
+
+    }
+
+}

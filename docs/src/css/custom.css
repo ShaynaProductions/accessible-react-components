@@ -1,9 +1,26 @@
+@import url("../../../showcase/theme-system/index.css");
+@import url("../../../showcase/src/components/components.css");
 :root {
-  --ifm-color-primary: #216e73;
-  --ifm-color-primary-dark: #1e6367;
-  --ifm-color-primary-darker: #1c5d61;
-  --ifm-color-primary-darkest: #174c50;
-  --ifm-color-primary-light: #24797f;
-  --ifm-color-primary-lighter: #267f85;
-  --ifm-color-primary-lightest: #2b9097;
+
+.example-box {
+    border: calc(var(--rpx) * 1) solid var(--theme-border-color);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: calc(var(--rpx) * 16) calc(var(--rpx) * 8);
+    margin-bottom: calc(var(--rpx) * 8);
+    margin-top: calc(var(--rpx) * 8);
+}
+.quick-modal {
+    max-width: calc(100vw - 2rem);
+    padding: calc(var(--rpx) * 8);
+    color: var(--gray-12);
+    background: var(--gray-1);
+    border: 1px solid var(--gray-6);
+    border-radius: 0.5rem;
+    box-shadow: 0 1rem 3rem rgb(0 0 0 / 0.25);
+}
+.quick-modal::backdrop {
+    background: rgb(0 0 0 / 0.5);
+}
 }

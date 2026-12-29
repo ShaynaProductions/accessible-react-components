@@ -1,0 +1,37 @@
+@layer system {
+    /*Based off Hue 360 - Vibrant */
+
+    :root {
+
+        --raw-red-1: 360 95% 95%;
+        --raw-red-2: 360 95% 90%;
+        --raw-red-3: 360 95% 80%;
+        --raw-red-4: 360 95% 70%;
+        --raw-red-5: 360 95% 55%;
+        --raw-red-6: 360 89% 45%;
+        --raw-red-7: 360 95% 35%;
+
+        --red-1: hsl(var(--raw-red-1));
+        --red-2: hsl(var(--raw-red-2));
+        --red-3: hsl(var(--raw-red-3));
+        --red-4: hsl(var(--raw-red-4));
+        --red-5: hsl(var(--raw-red-5));
+        --red-6: hsl(var(--raw-red-6));
+        --red-7: hsl(var(--raw-red-7));
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root {
+            /*Light Desaturated - Background */
+            --raw-red-7: 360 95% 95%;
+            --raw-red-6: 360 95% 90%;
+            --raw-red-5: 360 95% 80%;
+            --raw-red-4: 360 95% 70%;
+            --raw-red-3: 360 95% 55%;
+            --raw-red-2: 360 95% 45%;
+            --raw-red-1: 360 95% 35%;
+        }
+
+    }
+
+}

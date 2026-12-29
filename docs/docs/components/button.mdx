@@ -1,0 +1,180 @@
+import { Button } from "@accessible-react-components/showcase";
+import QuickModalExample from "@site/src/components/QuickModalExample";
+
+# Button
+
+Use `Button` to trigger an action in the current page, such as saving a form,
+opening a panel, or changing a setting. For navigation to another page, use a
+link instead.
+
+## Description
+
+`Button` renders a native HTML `<button>` and provides a consistent `onPress`
+activation callback operation by pointer and keyboard input. Its visual presentation is
+owned by the consuming application: use `className` and your styles to define
+the appearance.
+
+## Examples
+
+### Basic action
+
+<div className="example-box"><Button type="button" onPress={() => window.alert("Saved")}>Save changes</Button></div>
+<details>
+  <summary>View code</summary>
+
+```tsx
+import { Button } from "@accessible-react-components/showcase";
+
+export function SaveButton() {
+  return (
+    <Button type="button" onPress={() => window.alert("Saved")}>
+      Save changes
+    </Button>
+  );
+}
+```
+</details>
+
+### Disabled action
+
+`isDisabled` prevents activation and exposes the disabled state to assistive
+technology, keeping the button focusable, but disallowing any activity.
+
+The native `disabled` attribute removes the button from the tab order, making it harder or impossible for those using screen readers to identify and use a disabled button. This component overrides `disabled` when passed through and allows for a button to always be perceivable regardless of its ability to be operational.
+
+<div className="example-box"><Button type="button" isDisabled onPress={() => window.alert("This will not run")}>
+  Saving…
+</Button> </div>
+
+<details>
+  <summary>View code</summary>
+
+```tsx
+import { Button } from "@accessible-react-components/showcase";
+
+export function SavingButton() {
+  return (
+      <div className="example-box">
+    <Button type="button" isDisabled onPress={() => window.alert("This will not run")}>
+      Saving…
+    </Button> </div>
+  );
+}
+```
+</details>
+
+### Open a modal
+
+This example uses the native `<dialog>` element. `showModal()` opens it as a
+modal, and the browser provides modal focus behavior and Escape-to-close support.
+
+<QuickModalExample />
+
+<details>
+  <summary>View code</summary>
+
+```tsx
+import { useRef } from "react";
+import { Button } from "@accessible-react-components/showcase";
+
+export function QuickModalExample() {
+  const dialogRef = useRef<HTMLDialogElement>(null);
+
+  return (
+      <div className="example-box">
+      <Button type="button" onPress={() => dialogRef.current?.showModal()}>
+        Open Modal
+      </Button>
+      <dialog
+        ref={dialogRef}
+        aria-labelledby="quick-modal-title"
+        aria-describedby="quick-modal-description"
+      >
+        <h2 id="quick-modal-title">Modal</h2>
+        <p id="quick-modal-description">
+          This dialog can be dismissed with Escape or the close button.
+        </p>
+        <Button type="button" onPress={() => dialogRef.current?.close()}>
+          Close
+        </Button>
+      </dialog>
+    </div>
+  );
+}
+```
+</details>
+
+## API
+
+### Specific Button Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `children` | `React.ReactNode` | — | Required content inside the button. Visible text usually provides its accessible name. |
+| `onPress` | `(event: PressEvent<HTMLButtonElement>) => void` | — | Called when an enabled button is activated by click, Enter, or Space. |
+| `isDisabled` | `boolean` | `false` | Sets `aria-disabled="true"` and suppresses `onPress` while keeping the button focusable. |
+| `disabled` | `boolean` | `false` | Native HTML disabled behavior; the browser removes the button from sequential keyboard focus. |
+| `type` | `"button" \| "submit" \| "reset"` | HTML default | Sets the button’s form behavior. Set `type="button"` for actions that should not submit a form. |
+| `className` | `string` | — | Class name for application-defined styling. |
+| `id` | `string` | — | Unique DOM identifier. |
+| `role` | `"button" \| "combobox" \| "switch"` | Native `button` role | Optional role override; only use an override when the control implements that widget’s semantics. |
+
+The component also accepts standard React button attributes. `onClick` is part
+of React's native button type, but `Button` replaces that handler; use `onPress`
+for activation instead.
+
+### ARIA Attributes
+
+The default button role accepts global ARIA attributes and a set of
+button-specific attributes. The TypeScript props are role-aware, so not every
+ARIA attribute is valid for every role.
+
+| Attribute | Purpose |
+| --- | --- |
+| `aria-label` | Gives the button an accessible name when its visible content is not enough (for example, an icon-only button). |
+| `aria-labelledby` | Uses the text of another element as the button’s accessible name. Use this **or** `aria-label`, not both. |
+| `aria-describedby` | References supplementary instructions or details; it does not replace the button’s name. |
+| `aria-expanded` | Announces whether a region controlled by the button is expanded. |
+| `aria-controls` | References the element whose content or presence the button controls. |
+| `aria-haspopup` | Identifies the kind of popup opened by the button, when it opens one. |
+| `aria-pressed` | Exposes the on/off state of a toggle button. Keep the button’s label stable as the state changes. |
+| `aria-current` | Marks the button as the current item in a related set, when that meaning applies. |
+| `aria-disabled` | Exposes a disabled state. Prefer `isDisabled`, which also prevents activation and applies this attribute. |
+
+Other supported global attributes include `aria-braillelabel`,
+`aria-brailleroledescription`, `aria-busy`, `aria-description`, `aria-details`,
+`aria-flowto`, `aria-hidden`, `aria-keyshortcuts`, and `aria-owns`. The button
+role's type definition also permits the live-region attributes `aria-live`,
+`aria-atomic`, and `aria-relevant`; these are uncommon on buttons and should be
+used only when their semantics fit. The type definitions retain
+`aria-dropeffect` and `aria-grabbed` for compatibility, but both are deprecated
+ARIA attributes and should not be used in new code.
+
+## Accessibility Considerations
+
+- **Give the button a clear name.** Prefer concise visible text that describes
+  the action. If the button contains only an icon, provide `aria-label`, do not rely on the icon’s appearance alone. `aria-labelledby` is allowed but doesn't have many uses cases on a button;
+- **Keep interactive controls exposed.** Avoid `aria-hidden="true"` on a
+  focusable button; it can hide the control from assistive technology while
+  leaving it reachable by keyboard.
+- **Use the right element and role.** Use a button for an action and a link for
+  navigation. The default native button already has the `button` role; avoid a
+  redundant role override. An ARIA role changes the exposed semantics, not the
+  control’s behavior.
+- **Choose the disabled behavior deliberately.** Always explain why the
+  action is unavailable when that context is not otherwise clear through a tooltip or through `aria-describedby`.
+- **Keep keyboard focus visible.** Application styles should provide a visible,
+  high-contrast focus indicator and must not remove the browser outline without
+  an accessible replacement.
+- **Set the form type explicitly.** A native button inside a form defaults to
+  submit behavior; use `type="button"` for non-submit actions to avoid
+  accidentally submitting the form.
+- **Do not communicate state by color alone.** Make disabled, expanded, and
+  pressed states understandable through the control’s semantics and a visible
+  treatment that remains distinguishable in different themes.
+
+## Further Reading
+
+- [Accessibility Book Club: Accessible buttons: a deep dive](https://www.a11ybookclub.com/blogs/all-about-buttons-a-deep-dive-into-accessible-web-interactions)
+- [AudioEye: Accessibility for Buttohns: A Comprehensive Guide](https://www.audioeye.com/post/accessibility-for-buttons/)
+- [UX Planet: 14 Rules to Design Accessible Buttons](https://uxplanet.org/14-simple-rules-to-design-accessible-buttons-3eb48327792b)

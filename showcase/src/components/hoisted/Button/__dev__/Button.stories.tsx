@@ -12,7 +12,6 @@ import { getElementAriaArgTypes } from "accessible-react-components";
 
 import {
   AriaArgTypesContent,
-  commonComponentArgs,
   commonComponentArgTypes,
   focusArgTypes,
   returnFocusProps,
@@ -87,7 +86,7 @@ const meta = {
     isFocused: false,
     isHovered: false,
     children: "Name",
-    ...commonComponentArgs,
+    callingComponent: undefined,
     id: undefined,
     isDisabled: undefined,
     recipe: undefined,
@@ -160,7 +159,6 @@ function DefaultRender(args: StoryButtonProps) {
 }
 
 export const Default: Story = {
-  args: { ...meta.args },
   parameters: { controls: { sort: "none" } },
   render: DefaultRender,
 };

@@ -1,0 +1,36 @@
+@layer base-theme {
+    .background {
+        width: inherit;
+        height: calc(var(--rpx) * 50);
+        opacity: 1;
+    }
+
+    table {
+        border-top: calc(var(--rpx) * 1) solid var(--primary-12);
+        opacity: 1;
+        width: fit-content;
+    }
+
+    th {
+        font-size: calc(var(--rpx) * 16);
+        /*opacity: 1;*/
+    }
+
+    td {
+        min-width: calc(var(--rpx) * 70);
+
+        height: calc(var(--rpx) * 60);
+        font-size: calc(var(--rpx) * 12);
+        border: solid calc(var(--rpx) * 2) var(--primary-7);
+        opacity: 1;
+        color: var(--primary-12);
+
+        & div {
+            /*background-blend-mode: overlay;*/
+        }
+    }
+
+
+
+
+}

@@ -1,0 +1,54 @@
+@layer system {
+    /* based off Hue 203 */
+    :root {
+        --raw-frenchblue-1: 203 62% 98%;
+        --raw-frenchblue-2: 203 27% 96%;
+        --raw-frenchblue-3: 203 27% 92%;
+        --raw-frenchblue-4: 203 45% 85%;
+        --raw-frenchblue-5: 203 37% 82%;
+        --raw-frenchblue-6: 203 33% 73%;
+        --raw-frenchblue-7: 203 45% 70%;
+        --raw-frenchblue-8: 203 50% 65%;
+        --raw-frenchblue-9: 203 27% 50%;
+        --raw-frenchblue-10: 203 25% 40%;
+        --raw-frenchblue-11: 203 20% 30%;
+        --raw-frenchblue-12: 203 17% 20%;
+
+
+        --frenchblue-1: hsl(var(--raw-frenchblue-1));
+        --frenchblue-2: hsl(var(--raw-frenchblue-2));
+        --frenchblue-3: hsl(var(--raw-frenchblue-3));
+        --frenchblue-4: hsl(var(--raw-frenchblue-4));
+        --frenchblue-5: hsl(var(--raw-frenchblue-5));
+        --frenchblue-6: hsl(var(--raw-frenchblue-6));
+        --frenchblue-7: hsl(var(--raw-frenchblue-7));
+        --frenchblue-8: hsl(var(--raw-frenchblue-8));
+        --frenchblue-9: hsl(var(--raw-frenchblue-9));
+        --frenchblue-10: hsl(var(--raw-frenchblue-10));
+        --frenchblue-11: hsl(var(--raw-frenchblue-11));
+        --frenchblue-12: hsl(var(--raw-frenchblue-12));
+        --frenchblue-shadow: hsl(var(--raw-frenchblue-12)/ var(--shadow-opacity));
+        --frenchblue-overlay: hsl(var(--raw-frenchblue-5)/ var(--overlay-opacity));
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root {
+
+            --raw-frenchblue-12: 203 62% 98%;
+            --raw-frenchblue-11: 203 27% 96%;
+            --raw-frenchblue-10: 203 27% 92%;
+            --raw-frenchblue-9: 203 45% 85%;
+            --raw-frenchblue-8: 203 37% 82%;
+            --raw-frenchblue-7: 203 33% 73%;
+            --raw-frenchblue-6: 203 45% 70%;
+            --raw-frenchblue-5: 203 50% 65%;
+            --raw-frenchblue-4: 203 27% 50%;
+            --raw-frenchblue-3: 203 25% 40%;
+            --raw-frenchblue-2: 203 20% 37%;
+            --raw-frenchblue-1: 203 17% 20%;
+
+        }
+
+    }
+
+}

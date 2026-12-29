@@ -1,0 +1,55 @@
+@layer default-theme {
+    :root {
+        --theme-ease: 50ms;
+        --theme-border-radius: calc(var(--rpx) * 3);
+        --theme-border-width: calc(var(--rpx) * 1);
+        --theme-divider-style: solid;
+        --theme-font-size: var(--font-size-base);
+        --theme-item-size: var( --theme-font-size);
+        --theme-line-height: 1.5;
+        --const-wide-margin-offset: calc((100vw - (1281px - 1rem)) / 2);
+
+        --theme-background: hsl(var(--primary-raw-1) / 0.4);
+        --theme-site-border-width: calc(var(--rpx) * 2);
+
+        --focus-outline-offset: calc(var(--rpx) * 4);
+        --focus-outline-border-radius: calc(var(--rpx) * 2);
+        --focus-outline: calc(var(--rpx) * 2) solid;
+        --focus-outline-color: var(--theme-border-color);
+
+    }
+
+    body {
+        box-sizing: border-box;
+        margin: 0;
+        max-width: 1280px;
+
+        font-family:  system-ui, sans-serif;
+        line-height: 1.5;
+
+        border-radius: var(--theme-border-radius);
+        border-style: solid;
+        border-width: 0;
+
+        background-color: var(--theme-background);
+        border-color: transparent;
+        color: var(--primary-text-color);
+    }
+
+    @media screen and (min-width: 1281px) {
+
+        body {
+            margin-left: var(--const-wide-margin-offset);
+            margin-right: var(--const-wide-margin-offset);
+        }
+
+    }
+
+    @media (prefers-color-scheme: dark) {
+        body {
+            background-color: #000000;}
+    }
+
+
+}
+

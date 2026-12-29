@@ -1,0 +1,54 @@
+@layer default-theme {
+    :root {
+
+
+        --theme-background: var(--primary-1);
+        --theme-background-disabled: var(--primary-2);
+        --theme-background-focused: var(--primary-1);
+        --theme-background-hovered: var(--primary-1);
+        --theme-background-invalid: var(--primary-1);
+        --theme-background-pressed: var(--primary-2);
+        --theme-background-required: var(--theme-background);
+        --theme-background-selected: var(--primary-3);
+
+        --theme-border-color: var(--primary-7);
+        --theme-border-color-disabled: var(--primary-5);
+        --theme-border-color-focused: var(--primary-8);
+        --theme-border-color-hovered: var(--primary-8);
+        --theme-border-color-invalid: var(--red-5);
+        --theme-border-color-pressed: var(--primary-9);
+        --theme-border-color-required: var(--theme-border-color);
+        --theme-border-color-selected: var(--primary-11);
+        --theme-border-color-selected-disabled: var(--primary-7);
+
+        --theme-color: var(--primary-11);
+        --theme-color-disabled: var(--primary-7);
+        --theme-color-focused: var(--theme-color);
+        --theme-color-hovered: var(--primary-11);
+        --theme-color-invalid: var(--red-5);
+        --theme-color-pressed: var(--primary-11);
+        --theme-color-required: var(--accent-7);
+        --theme-color-selected: var(--primary-11);
+
+        --theme-fill: var(--primary-9);
+        --theme-fill-disabled: var(--primary-8);
+        --theme-fill-focused: var(--theme-color);
+        --theme-fill-hovered: var(--primary-11);
+        --theme-fill-invalid: var(--red-5);
+        --theme-fill-pressed: var(--primary-11);
+        --theme-fill-required: var(--theme-fill);
+        --theme-fill-selected: var(--primary-11);
+
+        --theme-heading-color: var(--primary-11);
+
+        --theme-text-color: var(--primary-11);
+        --theme-text-color-disabled: var(--primary-8);
+        --theme-text-color-focused: var(--primary-11);
+        --theme-text-color-hovered: var(--primary-9);
+        --theme-text-color-invalid: var(--red-7);
+        --theme-text-color-pressed: var(--primary-10);
+        --theme-text-color-required: var(--theme-text-color);
+        --theme-text-color-selected: var(--primary-10);
+
+    }
+}

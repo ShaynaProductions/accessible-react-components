@@ -1,0 +1,54 @@
+@layer system {
+    /* based off Hue 30 */
+    :root {
+        --raw-amber-1: 30 62% 98%;
+        --raw-amber-2: 30 27% 96%;
+        --raw-amber-3: 30 27% 92%;
+        --raw-amber-4: 30 45% 85%;
+        --raw-amber-5: 30 37% 82%;
+        --raw-amber-6: 30 33% 73%;
+        --raw-amber-7: 30 45% 70%;
+        --raw-amber-8: 30 50% 65%;
+        --raw-amber-9: 30 27% 50%;
+        --raw-amber-10: 30 25% 40%;
+        --raw-amber-11: 30 20% 30%;
+        --raw-amber-12: 30 17% 20%;
+
+
+        --amber-1: hsl(var(--raw-amber-1));
+        --amber-2: hsl(var(--raw-amber-2));
+        --amber-3: hsl(var(--raw-amber-3));
+        --amber-4: hsl(var(--raw-amber-4));
+        --amber-5: hsl(var(--raw-amber-5));
+        --amber-6: hsl(var(--raw-amber-6));
+        --amber-7: hsl(var(--raw-amber-7));
+        --amber-8: hsl(var(--raw-amber-8));
+        --amber-9: hsl(var(--raw-amber-9));
+        --amber-10: hsl(var(--raw-amber-10));
+        --amber-11: hsl(var(--raw-amber-11));
+        --amber-12: hsl(var(--raw-amber-12));
+        --amber-shadow: hsl(var(--raw-amber-12)/ var(--shadow-opacity));
+        --amber-overlay: hsl(var(--raw-amber-5)/ var(--overlay-opacity));
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root {
+
+            --raw-amber-12: 30 62% 98%;
+            --raw-amber-11: 30 27% 96%;
+            --raw-amber-10: 30 27% 92%;
+            --raw-amber-9: 30 45% 85%;
+            --raw-amber-8: 30 37% 82%;
+            --raw-amber-7: 30 33% 73%;
+            --raw-amber-6: 30 45% 70%;
+            --raw-amber-5: 30 50% 65%;
+            --raw-amber-4: 30 27% 50%;
+            --raw-amber-3: 30 25% 40%;
+            --raw-amber-2: 30 20% 37%;
+            --raw-amber-1: 30 17% 20%;
+
+        }
+
+    }
+
+}

@@ -1,0 +1,57 @@
+@layer default-theme {
+    :root {
+
+        --component-border-width: var(--theme-border-width);
+        --component-border-radius: var(--theme-border-radius);
+        --component-font-size: var(--theme-font-size);
+        --component-item-size: var(--component-font-size);
+        
+        --component-background: var(--theme-background);
+        --component-background-disabled: var(--theme-background-disabled);
+        --component-background-focused: var(--theme-background-focused);
+        --component-background-hovered: var(--theme-background-hovered);
+        --component-background-invalid: var(--theme-background-invalid);
+        --component-background-pressed: var(--theme-background-pressed);
+        --component-background-required: var(--theme-background-required);
+        --component-background-selected: var(--theme-background-selected);
+
+        --component-border-color: var(--theme-border-color);
+        --component-border-color-disabled: var(--theme-border-color-disabled);
+        --component-border-color-focused: var(--theme-border-color-focused);
+        --component-border-color-hovered:var(--theme-border-color-hovered);
+        --component-border-color-invalid: var(--theme-border-color-invalid);
+        --component-border-color-pressed: var(--theme-border-color-pressed);
+        --component-border-color-required: var(--theme-border-color-required);
+        --component-border-color-selected: var(--theme-border-color-required);
+        --component-border-color-selected-disabled: var(--theme-border-color-selected-disabled);
+
+        --component-color: var(--theme-color);
+        --component-color-disabled: var(--theme-color-disabled);
+        --component-color-focused: var(--theme-color-focused);
+        --component-color-hovered: var(--theme-color-hovered);
+        --component-color-invalid: var(--theme-color-invalid);
+        --component-color-pressed: var(--theme-color-pressed);
+        --component-color-required: var(--theme-color-required);
+        --component-color-selected: var(--theme-color-selected);
+
+        --component-fill: var(--theme-fill);
+        --component-fill-disabled: var(--theme-fill-disabled);
+        --component-fill-focused: var(--theme-fill-focused);
+        --component-fill-hovered: var(--theme-fill-hovered);
+        --component-fill-invalid: var(--theme-fill-invalid);
+        --component-fill-pressed: var(--theme-fill-pressed);
+        --component-fill-required: var(--theme-fill-required);
+        --component-fill-selected: var(--theme-fill-selected);
+
+        --component-text-color: var(--theme-text-color);
+        --component-text-color-disabled: var(--theme-text-color-disabled);
+        --component-text-color-focused: var(--theme-text-color-focused);
+        --component-text-color-hovered: var(--theme-text-color-hovered);
+        --component-text-color-invalid: var(--theme-text-color-invalid);
+        --component-text-color-pressed: var(--theme-text-color-pressed);
+        --component-text-color-required: var(--theme-text-color-required);
+        --component-text-color-selected: var(--theme-text-color-selected);
+
+    }
+
+}

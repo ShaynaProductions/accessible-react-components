@@ -14,8 +14,8 @@ docs site directly to the core library.
 
 Run `yarn storybook` from the repository root to browse component examples,
 read their interactive documentation, and check accessibility using Storybook's
-a11y addon. The [showcase example](./customization) demonstrates extending the
-core button with custom CSS and click-count behavior.
+a11y addon. The [Button documentation](./components/button) explains the
+component's API, usage examples, and accessibility considerations.
 
 ## License
 

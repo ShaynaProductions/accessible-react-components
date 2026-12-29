@@ -1,0 +1,23 @@
+@layer system {
+    :root {
+        --sizing-base: 1rem;
+        --rpx: calc(var(--sizing-base) * 0.0625);
+        --1rpx: var(--rpx);
+        --font-size-base: 16;
+        --shadow-opacity: 0.3;
+        --overlay-opacity: 0.2;
+    }
+    .srOnly {
+        border: 0;
+        clip: rect(var(--1rpx), var(--1rpx), var(--1rpx),var(--1rpx));
+        clip-path: inset(50%);
+        height: var(--1rpx);
+        margin: calc(var(--1rpx) * -1);
+        overflow: hidden !important;
+        padding: 0;
+        position: absolute !important;
+        width: var(--1rpx);
+        white-space: nowrap !important;
+    }
+
+}

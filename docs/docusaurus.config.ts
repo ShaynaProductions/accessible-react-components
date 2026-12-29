@@ -1,5 +1,9 @@
+import { createRequire } from "node:module";
 import { resolve } from "node:path";
 import type { Config } from "@docusaurus/types";
+
+const require = createRequire(import.meta.url);
+const postcssImport = require("postcss-import");
 
 const config: Config = {
   title: "Accessible React Components",
@@ -35,9 +39,17 @@ const config: Config = {
           resolve: {
             alias: {
               "@": resolve(siteDir, "../src"),
+              "accessible-react-components": resolve(
+                siteDir,
+                "../dist/accessible-react-components.js",
+              ),
             },
           },
         }),
+        configurePostCss: (postcssOptions) => {
+          postcssOptions.plugins.unshift(postcssImport());
+          return postcssOptions;
+        },
       };
     },
   ],

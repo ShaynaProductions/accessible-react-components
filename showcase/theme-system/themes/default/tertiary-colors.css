@@ -1,0 +1,35 @@
+@layer default-theme {
+    :root {
+        --tertiary-1: var(--amber-1);
+        --tertiary-2: var(--amber-2);
+        --tertiary-3: var(--amber-3);
+        --tertiary-4: var(--amber-4);
+        --tertiary-5: var(--amber-5);
+        --tertiary-6: var(--amber-6);
+        --tertiary-7: var(--amber-7);
+        --tertiary-8: var(--amber-8);
+        --tertiary-9: var(--amber-9);
+        --tertiary-10: var(--amber-10);
+        --tertiary-11: var(--amber-11);
+        --tertiary-12: var(--amber-12);
+
+        --tertiary-raw-1: var(--raw-amber-1);
+        --tertiary-raw-2: var(--raw-amber-2);
+        --tertiary-raw-3: var(--raw-amber-3);
+        --tertiary-raw-4: var(--raw-amber-4);
+        --tertiary-raw-5: var(--raw-amber-5);
+        --tertiary-raw-6: var(--raw-amber-6);
+        --tertiary-raw-7: var(--raw-amber-7);
+        --tertiary-raw-8: var(--raw-amber-8);
+        --tertiary-raw-9: var(--raw-amber-9);
+        --tertiary-raw-10: var(--raw-amber-10);
+        --tertiary-raw-11: var(--raw-amber-11);
+        --tertiary-raw-12: var(--raw-amber-12);
+
+        --tertiary-shadow: var(--amber-shadow);
+        --tertiary-overlay: var(--amber-overlay);
+
+        --tertiary-text-color: var(--tertiary-12);
+
+    }
+}

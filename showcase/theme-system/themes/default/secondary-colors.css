@@ -1,0 +1,37 @@
+@layer default-theme {
+    :root {
+        --secondary-1: var(--frenchblue-1);
+        --secondary-2: var(--frenchblue-2);
+        --secondary-3: var(--frenchblue-3);
+        --secondary-4: var(--frenchblue-4);
+        --secondary-5: var(--frenchblue-5);
+        --secondary-6: var(--frenchblue-6);
+        --secondary-7: var(--frenchblue-7);
+        --secondary-8: var(--frenchblue-8);
+        --secondary-9: var(--frenchblue-9);
+        --secondary-10: var(--frenchblue-10);
+        --secondary-11: var(--frenchblue-11);
+        --secondary-12: var(--frenchblue-12);
+
+        --secondary-raw-1: var(--raw-frenchblue-1);
+        --secondary-raw-2: var(--raw-frenchblue-2);
+        --secondary-raw-3: var(--raw-frenchblue-3);
+        --secondary-raw-4: var(--raw-frenchblue-4);
+        --secondary-raw-5: var(--raw-frenchblue-5);
+        --secondary-raw-6: var(--raw-frenchblue-6);
+        --secondary-raw-7: var(--raw-frenchblue-7);
+        --secondary-raw-8: var(--raw-frenchblue-8);
+        --secondary-raw-9: var(--raw-frenchblue-9);
+        --secondary-raw-10: var(--raw-frenchblue-10);
+        --secondary-raw-11: var(--raw-frenchblue-11);
+        --secondary-raw-12: var(--raw-frenchblue-12);
+
+        --secondary-shadow: var(--frenchblue-shadow);
+        --secondary-overlay: var(--frenchblue-overlay);
+
+        --secondary-text-color: var(--secondary-12);
+
+    }
+}
+
+
