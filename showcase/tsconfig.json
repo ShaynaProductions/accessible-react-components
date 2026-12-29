@@ -1,10 +1,15 @@
 {
   "extends": "../tsconfig.json",
+  "files": ["../src/styles.d.ts", ".storybook/main.ts", ".storybook/preview.ts"],
   "compilerOptions": {
     "rootDir": "..",
     "declaration": false,
     "declarationMap": false,
-    "sourceMap": false
+    "sourceMap": false,
+    "paths": {
+      "@/*": ["../src/*"],
+      "accessible-react-components": ["../src/index.ts"]
+    }
   },
   "include": ["src"]
 }

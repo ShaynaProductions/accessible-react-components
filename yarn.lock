@@ -22,6 +22,7 @@ __metadata:
   resolution: "@accessible-react-components/showcase@workspace:showcase"
   dependencies:
     "@types/react": 19.3.3
+    accessible-react-components: "workspace:*"
     typescript: 6.0.3
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
@@ -6104,6 +6105,7 @@ __metadata:
     "@mdx-js/react": ^3.0.0
     "@types/react": ^18
     "@types/react-dom": ^18
+    accessible-react-components: "workspace:*"
     clsx: ^2.1.1
     prism-react-renderer: ^2.4.1
     react: ^18.3.1
@@ -6111,7 +6113,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"accessible-react-components@workspace:.":
+"accessible-react-components@workspace:*, accessible-react-components@workspace:.":
   version: 0.0.0-use.local
   resolution: "accessible-react-components@workspace:."
   dependencies:

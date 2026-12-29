@@ -1,12 +1,12 @@
 
 import { AriaRole } from "react";
-import {ElementAriaRole, ElementName} from "@/types/aria";
+import {ElementAriaRole, ElementName} from "../../types/aria";
 import type {
     AriaAttributeName,
     DocumentedAriaAttribute,
     ElementAriaArgTypes,
     RegisteredAriaRole
-} from "@/types/aria/internalAriaTypes";
+} from "../../types/aria/internalAriaTypes";
 import {
     announceAriaAttributeNames,
     ariaAttributeDescriptions,
@@ -14,8 +14,8 @@ import {
     authorNamingAttributeNames,
     deprecatedAriaAttributeNames,
     globalAriaAttributeNames
-} from "@/types/aria/ariaAttributes";
-import {ariaRoleAttributeMap, elementRoleMap} from "@/types/aria/ariaRoles";
+} from "../../types/aria/ariaAttributes";
+import {ariaRoleAttributeMap, elementRoleMap} from "../../types/aria/ariaRoles";
 
 function getRegisteredAriaRolesForElement(
     element: ElementName,

@@ -14,6 +14,7 @@ module.exports = {
   coverageDirectory: "coverage",
   coveragePathIgnorePatterns: [
     "<rootDir>/src/.*/__development__/",
+    "[/\\\\]__dev__[/\\\\]",
     "<rootDir>/src/types/",
     "<rootDir>/src/svg/*.*",
     "<rootDir>/src/.*/index.ts",

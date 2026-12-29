@@ -7,6 +7,13 @@ const config: StorybookConfig = {
     name: "@storybook/react-vite",
     options: {},
   },
+  typescript: {
+    reactDocgen: "react-docgen-typescript",
+    reactDocgenTypescriptOptions: {
+      propFilter: (prop) =>
+        prop.type.name !== "function" && prop.type.name !== "symbol",
+    },
+  },
 };
 
 export default config;
